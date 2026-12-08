@@ -14,7 +14,7 @@ Keryx is a 10 BPS BlockDAG where GPU miners serve open, uncensored AI models to 
 | [**keryx-miner**](https://github.com/Keryx-Labs/keryx-miner) | GPU miner: Proof-of-Model walk and on-demand inference (CUDA, Linux, Windows, HiveOS) |
 | [**keryx-desktop-wallet**](https://github.com/Keryx-Labs/keryx-desktop-wallet) | Official desktop wallet: hold and send KRX, and chat privately with the network's models |
 | [**keryx-mobile-wallet**](https://github.com/Keryx-Labs/keryx-mobile-wallet) | Official mobile wallet: KRX and private AI chat in your pocket |
-| [**keryx-stratum-bridge**](https://github.com/Keryx-Labs/keryx-stratum-bridge) | Connect your rigs to your own node over Stratum, with full inference support |
+| [**keryx-stratum-bridge**](https://github.com/Keryx-Labs/keryx-stratum-bridge) | Connect all your rigs to your own node over Stratum, with full inference support |
 | [**keryx-gateway**](https://github.com/Keryx-Labs/keryx-gateway) | Keryx inference for AI agents: REST API and MCP server |
 | [**keryx-dnsseeder**](https://github.com/Keryx-Labs/keryx-dnsseeder) | DNS seeder for peer discovery |
 | [**keryx-api (private)**](https://github.com/Keryx-Labs/keryx-api) | Rust indexer and API behind the explorer, wallets and AI requests |
