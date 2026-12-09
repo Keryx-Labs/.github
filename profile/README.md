@@ -2,7 +2,7 @@
 
 **Intelligence is the message. Keryx is the messenger.**
 
-Keryx is a 10 BPS BlockDAG where GPU miners serve open, uncensored AI models to people and on-chain agents. Every block carries **Proof-of-Model**, a memory-hard proof that the miner holds the model weights, and every answer can be audited on chain.
+Keryx is a 10 BPS BlockDAG where GPU miners serve open, uncensored AI models to people and on-chain agents. Every block carries **Proof-of-Model**, a memory-hard proof that the miner holds the model weights, and every answer are audited on chain.
 
 ---
 
